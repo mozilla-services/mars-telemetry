@@ -418,6 +418,26 @@ ad:
       - sponsored_top_site_scoring_2
       - sponsored_top_site_scoring_3
       - sponsored_top_site_scoring_4
+      - tile_utm_0
+      - tile_utm_1
+      - tile_utm_2
+      - tile_utm_3
+      - tile_utm_4
+      - tile_utm_5
+      - tile_utm_6
+      - tile_utm_7
+      - tile_utm_8
+      - tile_utm_9
+      - tile_utm_10
+      - tile_utm_11
+      - tile_utm_12
+      - tile_utm_13
+      - tile_utm_14
+      - tile_utm_15
+      - tile_utm_16
+      - tile_utm_17
+      - tile_utm_18
+      - tile_utm_19
 
 ad_client:
   context_id:
